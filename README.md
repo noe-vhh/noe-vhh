@@ -57,7 +57,3 @@
 * BCom IT Management student 🎓
 * Aspiring Master's Degrees in AI 🚀
 * A running enthusiast, because coding marathons aren't enough! 🏃‍♀️
-
-</br>
-
-![Noè's GitHub stats](https://github-readme-stats.vercel.app/api?username=noe-vhh&show_icons=true&theme=apprentice) ![Codewars](https://github.r2v.ch/codewars?user=KnightLight&stroke=#ffffaf)
