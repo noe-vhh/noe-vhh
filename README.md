@@ -1,59 +1,40 @@
-# Hi, I'm Noè
-![](https://komarev.com/ghpvc/?username=noe-vhh&color=e98d54)
+# Hi, I'm Noè 👋
 
-<img src="https://github.com/noe-vhh/noe-vhh/blob/main/rolling.gif" alt="gif" style="width:200px; height:200px;" img align="right" img align="top">
+<img src="https://github.com/noe-vhh/noe-vhh/blob/main/rolling.gif" alt="gif" width="200" align="right">
 
-<p>
-<!-- Microsoft Certified -->
-<img src="https://img.shields.io/badge/Microsoft_Certified-0078D4?logo=microsoft&logoColor=white" alt="Microsoft Certified" style="height:25px;">
+**Junior DevOps Engineer @ Pinkmatter** - *Engineering systems for Space & Earth Observation.*
 
-<!-- Harvard CS50 -->
-<img src="https://img.shields.io/badge/Harvard_CS50-AC2D2D?logo=harvard&logoColor=white" alt="Harvard CS50" style="height:25px;">
+![](https://komarev.com/ghpvc/?username=noe-vhh&color=e98d54&style=flat-square)
 
-<!-- Python Badge -->
-<img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" alt="Python" style="height:25px;">
+---
 
-<!-- PyTorch Badge -->
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch" style="height:25px;">
+### 🚀 The Current Project: Relay
+**Relay** is a terminal companion app that provides a high-performance web interface wrapped into a native application.
+* **The Stack:** Python, CSS3 & HTML/HTMX (Backend/Logic) via **pywebview**.
+* **The Goal:** Providing a seamless, interactive GUI for complex CLI-driven workflows without the overhead of heavy frameworks.
 
-<!-- TensorFlow -->
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white" alt="TensorFlow" style="height:25px;">
+---
 
-<!-- Java Badge -->
-<img src="https://img.shields.io/badge/Java-ED8B00?logo=java&logoColor=white" alt="Java" style="height:25px;">
+### 🛠️ Technical Arsenal
 
-<!-- SQL Badge -->
-<img src="https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white" alt="SQL" style="height:25px;">
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **Cloud & Orchestration** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| **CI/CD & Testing** | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Kiwi_TCMS](https://img.shields.io/badge/Kiwi_TCMS-E02020?style=flat-square&logo=testrail&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Observability** | ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=flat-square&logo=influxdb&logoColor=white) |
+| **Development** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![HTMX](https://img.shields.io/badge/HTMX-3366CC?style=flat-square&logo=htmx&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![pywebview](https://img.shields.io/badge/pywebview-4B8BBE?style=flat-square&logo=python&logoColor=white) |
 
-<!-- Microsoft Azure Badge -->
-<img src="https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white" alt="Azure" style="height:25px;">
+---
 
-<!-- AWS -->
-<img src="https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white" alt="AWS" style="height:25px;">
+### 🎓 Education & Growth
+* **PGDip in Artificial Intelligence** 🤖
+* **BCom in IT Management** 🎓 
+* **Aspiring MLOps Specialist** 🚀
+* **Running Enthusiast** - *Because terminal marathons aren't the only ones I finish!* 🏃‍♀️
 
-<!-- Docker -->
-<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker" style="height:25px;">
+---
 
-<!-- Git -->
-<img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git" style="height:25px;">
+### 🌍 Roots
+<img src="https://github.com/noe-vhh/noe-vhh/blob/main/netherlands.png" width="30"> & <img src="https://github.com/noe-vhh/noe-vhh/blob/main/south-africa.png" width="30">
 
-<!-- HTML Badge -->
-<img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML" style="height:25px;">
-
-<!-- CSS Badge -->
-<img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS" style="height:25px;">
-
-<!-- Excel Badge -->
-<img src="https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white" alt="Excel" style="height:25px;">
-</p>
-
-</br>
-
-<img src="https://github.com/noe-vhh/noe-vhh/blob/main/netherlands.png" alt="NLD" width="50px"> <img src="https://github.com/noe-vhh/noe-vhh/blob/main/south-africa.png" alt="RSA" width="50px">
-
-</br>
-
-* Postgraduate Diploma in Artificial Intelligence 🤖
-* BCom IT Management student 🎓
-* Aspiring Master's Degrees in AI 🚀
-* A running enthusiast, because coding marathons aren't enough! 🏃‍♀️
+[LinkedIn](www.linkedin.com/in/noe-vhh)
