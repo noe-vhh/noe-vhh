@@ -1,6 +1,8 @@
 # Hi, I'm Noè 👋
 
-Junior DevOps Engineer at Pinkmatter Solutions, moving into machine learning engineering with a focus on computer vision. I build systems for Earth Observation.
+I build systems for Earth Observation.
+
+Junior DevOps Engineer at Pinkmatter Solutions, moving into machine learning engineering with a focus on computer vision.
 
 ## 🛠️ Toolbox
 
